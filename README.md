@@ -42,7 +42,7 @@
 ***
 
 ### 🎯Currently in progress
-* *MICCAI 2027 about EEG*
+* *MICCAI 2027*
 
 ***
 
@@ -65,4 +65,4 @@
 
 <br />
 <br />
-last updated : Nov 27, 2026
+last updated : Dec 03, 2026
