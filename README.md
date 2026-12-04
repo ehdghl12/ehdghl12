@@ -1,12 +1,12 @@
 ### **Donghoé Heo**
 * Konyang University, Medical Campus
-* Department of Medical Artificial Intelligence
+* [Department of Medical Artificial Intelligence](https://ai.konyang.ac.kr/ai.do)
 * Junior
 
 ***
 
 ### ♣️Affiliation
-* `2026.09 - `MIND Lab, 건양대학교 인공지능학과
+* `2026.09 - `[MIND Lab](https://sites.google.com/view/mindlab-kyu/), 건양대학교 인공지능학과
 * `2026.06 - `AWS DeepRacer, 건양대학교 SW중심대학사업단
 * `2025.03 - 2026.12`제5대 학생회 MAI, 건양대학교 인공지능학과
 * `2025.03 - ` MAINIX, 건양대학교 인공지능학과
@@ -42,7 +42,7 @@
 ***
 
 ### 🎯Currently in progress
-* *MICCAI 2027*
+* *[MICCAI 2027](https://conferences.miccai.org/2027/en/)*
 
 ***
 
