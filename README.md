@@ -1,6 +1,6 @@
 ### **Donghoé Heo**
 * Konyang University, Medical Campus
-* Department of Artificial Intelligence
+* Department of Medical Artificial Intelligence
 * Junior
 
 ***
