@@ -31,7 +31,7 @@
 * `06.03 - 06.05` [2026 ILRC 물류로봇경진대회(이동 분야)](https://kyusw.konyang.ac.kr/cop/bbs/BBSMSTR_000000002142/selectBoardArticle.do?nttId=289551&pageIndex=3&searchCnd=&searchWrd=) - 과학기술정보통신부
 * `06.29 - 06.30` AI Agent Action Decision - 건양대학교 SW중심대학사업단*
 * `07.01 - 07.15` 2026 SW중심대학 디지털경진대회 - 건양대학교 SW중심대학사업단*
-* `07.20 - 07.22` X-ray 영상 AI 멀티라벨 분류 해커톤 - 건양대학교 RISE사업단
+* `07.20 - 07.22` [X-ray 영상 AI 멀티라벨 분류 해커톤](https://www.konyang.ac.kr/cop/bbs/BBSMSTR_000000000563/selectBoardArticle.do?nttId=289427&kind=&mno=sitemap_02&pageIndex=1&searchCnd=&searchWrd=) - 건양대학교 RISE사업단
 * `09.01 - 12.31` 국방 AI 인재양성 사업(전 장병 맞춤형 온라인 AI 교육 연구 보조) - KAIST(한국과학기술원)
 * `09.18 - 09.19` [AI 창업 캠프](https://kyusw.konyang.ac.kr/cop/bbs/BBSMSTR_000000002142/selectBoardArticle.do?nttId=294031&pageIndex=2&searchCnd=&searchWrd=) - 건양대학교 SW중심대학사업단
 * `10.17 - 11.02` [2026 Discover the World(한·일 교류 창업캠프)](https://kyusw.konyang.ac.kr/cop/bbs/BBSMSTR_000000002142/selectBoardArticle.do?nttId=295741&pageIndex=1&searchCnd=&searchWrd=) - Kyushu Sangyo University, 건양대학교 SW중심대학사업단
