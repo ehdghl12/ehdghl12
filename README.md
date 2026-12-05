@@ -57,10 +57,10 @@
 ***
 
 ### 🎮Tech Stacks
-* python, PyTorch
-* C/C++, Java, Swift
-* AWS
-* Adobe Pr, Ae, Ps
+* `python` `PyTorch`
+* `C/C++` `Java` `Swift`
+* `AWS` `NAVERCLOUD`
+* `Adobe` `Pr` `Ae` `Ps`
 
 
 <br />
