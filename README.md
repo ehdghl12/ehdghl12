@@ -38,7 +38,8 @@
 * `10.26 - 11.22` [EEG/EMG Foundation Challenge 2026](https://neural-interfaces26.github.io/index.html) - Track 2: BCI Decoding, 상위15% - UC San Diego
 * `11.01 - 12.01` 학생설계 융합수업 DYC 프로젝트 경진대회, 피부 병변 영상 분할을 이용한 AI 건강 상태 관찰 시스템 - 건양대학교 휴머니티칼리지
 * `11.25`         2026 AI·SW중심대학 우수작품 경진대회, 설명 가능한 패혈증 조기경보 시스템 - AI·SW중심대학협의회
-  
+### 2027
+
 ***
 
 ### 🎯Currently in progress
