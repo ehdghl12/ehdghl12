@@ -44,7 +44,6 @@
 
 ### 🎯Currently in progress
 * *[MICCAI 2027](https://conferences.miccai.org/2027/en/)*
-* *AIDC*
 
 ***
 
