@@ -6,11 +6,11 @@
 ***
 
 ### ♣️Affiliation
-* `2026.09 - `[MIND Lab](https://sites.google.com/view/mindlab-kyu/), 건양대학교 인공지능학과
-* `2026.06 - `AWS DeepRacer, 건양대학교 SW중심대학사업단
-* `2025.03 - 2027.03`제5대 학생회 MAI, 건양대학교 인공지능학과
-* `2025.03 - ` MAINIX, 건양대학교 인공지능학과
-* `2025.03 - 12`LYNQ, 건양대학교 인공지능학과
+* `2026.09 - `[MIND Lab](https://sites.google.com/view/mindlab-kyu/), URA - 건양대학교 인공지능학과
+* `2026.06 - `AWS DeepRacer, Member - 건양대학교 SW중심대학사업단
+* `2025.03 - 2027.03`제5대 학생회 MAI, GA Dept. - 건양대학교 인공지능학과
+* `2025.03 - ` MAINIX, Member - 건양대학교 인공지능학과
+* `2025.03 - 12`LYNQ, Member - 건양대학교 인공지능학과
 
 ***
 
