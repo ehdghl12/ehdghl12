@@ -14,6 +14,12 @@
 
 ***
 
+### 🎯Currently in progress
+* *[MICCAI 2027](https://conferences.miccai.org/2027/en/) - MIND Lab*
+* *학부생 방학 집중연구 프로그램 - AI중심대학사업*
+
+***
+
 ### ⛵️Experiences
 ### 2022
 * `07.01 - 10.31` EEG신호를 활용한 감정인식분류 인공지능 모델에 관한 연구 (CEIC 2022) - 건양대학교 LINC 3.0 사업단 Lab-corps
@@ -41,12 +47,6 @@
 * `12.17 - 00.00` 학부생 방학 집중연구 프로그램 - AI중심대학사업
 ### 2027
 *
-
-***
-
-### 🎯Currently in progress
-* *[MICCAI 2027](https://conferences.miccai.org/2027/en/) - MIND Lab*
-* *학부생 방학 집중연구 프로그램 - AI중심대학사업*
 
 ***
 
