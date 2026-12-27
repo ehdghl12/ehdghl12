@@ -66,7 +66,6 @@
 ### 🎮Tech Stacks
 > `python` `PyTorch` `C/C++` `Java` `Swift` <br/>
 > `AWS` `SQL` `NAVERCLOUD` <br/>
-> `Adobe` `Pr` `Ae` `Ps`
 
 
 <br />
