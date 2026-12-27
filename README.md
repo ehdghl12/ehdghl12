@@ -61,13 +61,6 @@
 -->
 
 
-***
-
-### 🎮Tech Stacks
-> `python` `PyTorch` `C/C++` `Java` `Swift` <br/>
-> `AWS` `SQL` `NAVERCLOUD` <br/>
-
-
 <br />
 
 *last updated : Dec 28, 2026*
