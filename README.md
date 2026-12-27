@@ -1,7 +1,7 @@
 ### **Donghoé Heo**
 * Konyang University, Medical Campus
 * [Department of Medical Artificial Intelligence](https://ai.konyang.ac.kr/ai.do)
-* Junior
+* Senior
 
 ***
 
@@ -71,4 +71,4 @@
 
 <br />
 
-*last updated : Dec 17, 2026*
+*last updated : Dec 28, 2026*
