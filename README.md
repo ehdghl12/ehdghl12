@@ -17,13 +17,12 @@
 
 ### 🎯Currently in progress
 * *[MICCAI 2027](https://conferences.miccai.org/2027/en/) - MIND Lab*
-* *학부생 방학 집중연구 프로그램 - AI중심대학사업*
 
 ***
 
 ### ⛵️Experiences
 <!-- * `2027 Feb.` MICCAI 2027 - MIND LAB -->
-<!-- * `2026 Dec. - 2027 Feb.` 학부생 방학 집중연구 프로그램, LLM Wiki 기반 소아약물안전 정보 검증 및 오류 규정 연구 - 건양대학교 SW중심대학사업단 -->
+* `2026 Dec. - 2027 Feb.` 학부생 집중연구 프로그램, LLM Wiki 기반 소아약물안전 정보 검증 및 오류 규정 연구 - 건양대학교 SW중심대학사업
 * `2026 Nov.`        2026 AI·SW중심대학 우수작품 경진대회, 설명 가능한 패혈증 조기경보 시스템 - AI·SW중심대학협의회
 * `2026 Nov.`        학생설계 융합수업 DYC 프로젝트 경진대회, 피부 병변 영상 분할을 이용한 AI 건강 상태 관찰 시스템 - 건양대학교 휴머니티칼리지
 * `2026 Oct. - Nov.` EEG/EMG Foundation Challenge 2026 - Track 2: BCI Decoding, 상위13% - Yneuro, Inria, UC San Diego
